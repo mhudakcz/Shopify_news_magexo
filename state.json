@@ -3,20 +3,20 @@
     "shopify_dev_changelog": {
       "url": "https://shopify.dev/changelog/feed.xml",
       "kanal": "dev-changelog",
-      "last_run": "2026-12-02T12:00:00Z",
-      "last_item_pubdate": "2026-12-01T00:00:00Z"
+      "last_run": "2026-12-04T12:00:00Z",
+      "last_item_pubdate": "2026-12-03T21:15:00Z"
     },
     "shopify_merchant_changelog": {
       "url": "https://changelog.shopify.com/feed",
       "kanal": "merchant-changelog",
-      "last_run": "2026-12-02T12:00:00Z",
+      "last_run": "2026-12-04T12:00:00Z",
       "last_item_pubdate": "2026-12-01T10:00:00-05:00"
     },
     "shopify_cz_blog": {
       "url": "https://www.shopify.com/cz/blog/latest",
       "kanal": "blog",
       "scrape": true,
-      "last_run": "2026-12-02T12:00:00Z",
+      "last_run": "2026-12-04T12:00:00Z",
       "last_item_pubdate": "2026-11-20T00:00:00Z"
     }
   }
